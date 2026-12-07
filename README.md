@@ -4,7 +4,7 @@ An interactive Power BI dashboard that analyzes user growth, engagement and chat
 
 ## Dashboard Preview
 
-![Home](images/home.png)
+![Home](home.png)
 ![Overview](images/overview.png)
 ![Chatbot Analysis](images/chatbot_analysis.png)
 
